@@ -1,0 +1,115 @@
+ <!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khám Phá Công Nghệ</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #0077cc;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            color: #0077cc;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            display: block;
+            margin: 10px auto;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #222;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Khám Phá Thế Giới Công Nghệ</h1>
+        <p>Website HTML đơn giản cho dự án cuối khóa</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Giới Thiệu</h2>
+            <p>
+                Công nghệ đang thay đổi cuộc sống của chúng ta mỗi ngày.
+                Từ trí tuệ nhân tạo đến điện thoại thông minh, mọi thứ đều phát triển rất nhanh.
+            </p>
+
+            <img 
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+                alt="Hình ảnh công nghệ hiện đại">
+        </section>
+
+        <section>
+            <h2>Các Công Nghệ Phổ Biến</h2>
+
+            <ul>
+                <li>Trí tuệ nhân tạo (AI)</li>
+                <li>Điện toán đám mây</li>
+                <li>Internet vạn vật (IoT)</li>
+                <li>Lập trình Web</li>
+                <li>An ninh mạng</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Lý Do Nên Học Công Nghệ</h2>
+
+            <p>
+                Học công nghệ giúp bạn có nhiều cơ hội nghề nghiệp,
+                phát triển tư duy logic và tạo ra các sản phẩm hữu ích cho xã hội.
+            </p>
+
+            <img 
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                alt="Lập trình viên đang làm việc">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Website được tạo bằng HTML & CSS</p>
+    </footer>
+
+</body>
+</html>
