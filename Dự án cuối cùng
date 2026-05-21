@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Du Lịch Việt Nam</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #009966;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        main {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            color: #009966;
+        }
+
+        img {
+            width: 100%;
+            max-width: 500px;
+            display: block;
+            margin: 15px auto;
+            border-radius: 10px;
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Khám Phá Du Lịch Việt Nam</h1>
+        <p>Website giới thiệu những địa điểm nổi tiếng tại Việt Nam</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Giới Thiệu</h2>
+
+            <p>
+                Việt Nam là một đất nước có nhiều cảnh đẹp nổi tiếng,
+                văn hóa đa dạng và ẩm thực hấp dẫn.
+                Đây là điểm đến lý tưởng cho khách du lịch trong và ngoài nước.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1528127269322-539801943592"
+                 alt="Cảnh đẹp du lịch Việt Nam">
+        </section>
+
+        <section>
+            <h2>Địa Điểm Nổi Tiếng</h2>
+
+            <ul>
+                <li>Vịnh Hạ Long</li>
+                <li>Đà Nẵng</li>
+                <li>Đà Lạt</li>
+                <li>Phú Quốc</li>
+                <li>Hội An</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Ẩm Thực Việt Nam</h2>
+
+            <p>
+                Việt Nam nổi tiếng với nhiều món ăn ngon như phở,
+                bánh mì, bún bò Huế và gỏi cuốn.
+                Ẩm thực là một phần quan trọng trong văn hóa Việt Nam.
+            </p>
+
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1"
+                 alt="Món ăn Việt Nam">
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Website Du Lịch Việt Nam</p>
+    </footer>
+
+</body>
+
+</html>
